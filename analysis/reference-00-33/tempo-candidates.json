@@ -1,0 +1,29 @@
+{
+  "method": "spectral-flux autocorrelation; music tempo candidates, not listening-verified beat grid",
+  "candidates": [
+    {
+      "bpm": 117.65,
+      "correlation": 0.4074
+    },
+    {
+      "bpm": 77.92,
+      "correlation": 0.272
+    },
+    {
+      "bpm": 85.71,
+      "correlation": -0.0543
+    },
+    {
+      "bpm": 93.75,
+      "correlation": -0.0642
+    },
+    {
+      "bpm": 157.89,
+      "correlation": -0.0671
+    },
+    {
+      "bpm": 98.36,
+      "correlation": -0.0702
+    }
+  ]
+}

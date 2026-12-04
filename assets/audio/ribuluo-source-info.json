@@ -1,0 +1,15 @@
+{
+  "source": "D:/xwechat_files/wxid_gjhyyeb5ywtg12_273d/msg/video/2026-10/dc340756cfce20bbc7dab9ca918a1a3f.mp4",
+  "m4a": "C:\\Users\\19413\\Documents\\ChatGPT\\一屋饭香\\assets\\audio\\ribuluo-source.m4a",
+  "wav": "C:\\Users\\19413\\Documents\\ChatGPT\\一屋饭香\\assets\\audio\\ribuluo-source.wav",
+  "channels": 2,
+  "sample_rate": 44100,
+  "sample_width_bytes": 2,
+  "samples_per_channel": 9789440,
+  "decoded_duration_seconds": 221.98276643990928,
+  "m4a_bytes": 3591607,
+  "wav_bytes": 39157884,
+  "aac_stream_copy": true,
+  "full_decode_check": "passed",
+  "listening_review": "not_performed"
+}

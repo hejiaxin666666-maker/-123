@@ -1,0 +1,49 @@
+127.0.0.1 - - [27/Oct/2026 11:46:34] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [27/Oct/2026 11:46:34] "GET /poster.png HTTP/1.1" 200 -
+127.0.0.1 - - [27/Oct/2026 11:46:34] "GET /ribuluo-v2.webm HTTP/1.1" 200 -
+127.0.0.1 - - [27/Oct/2026 11:46:34] code 404, message File not found
+127.0.0.1 - - [27/Oct/2026 11:46:34] "GET /favicon.ico HTTP/1.1" 404 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 61713)
+Traceback (most recent call last):
+  File "D:\PYTHON\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\PYTHON\Lib\http\server.py", line 1320, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                             directory=args.directory)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\PYTHON\Lib\http\server.py", line 672, in __init__
+    super().__init__(*args, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\PYTHON\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "D:\PYTHON\Lib\http\server.py", line 436, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\PYTHON\Lib\http\server.py", line 424, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "D:\PYTHON\Lib\http\server.py", line 679, in do_GET
+    self.copyfile(f, self.wfile)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "D:\PYTHON\Lib\http\server.py", line 881, in copyfile
+    shutil.copyfileobj(source, outputfile)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "D:\PYTHON\Lib\shutil.py", line 204, in copyfileobj
+    fdst_write(buf)
+    ~~~~~~~~~~^^^^^
+  File "D:\PYTHON\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。
+----------------------------------------
+127.0.0.1 - - [27/Oct/2026 11:47:21] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [27/Oct/2026 11:47:21] "GET /poster.png HTTP/1.1" 304 -
+127.0.0.1 - - [27/Oct/2026 11:47:21] "GET /ribuluo-v2.webm HTTP/1.1" 200 -
+127.0.0.1 - - [27/Oct/2026 11:53:26] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [27/Oct/2026 11:53:26] "GET /poster.png HTTP/1.1" 304 -
+127.0.0.1 - - [27/Oct/2026 11:53:26] "GET /ribuluo-v2.webm?revision=story-final HTTP/1.1" 200 -
+127.0.0.1 - - [27/Oct/2026 15:16:38] "GET /ribuluo-v2.webm?revision=story-final HTTP/1.1" 200 -

@@ -1,0 +1,1076 @@
+{
+  "method": "Whisper base cross-attention alignment of user-provided LRC text in phrase windows",
+  "status": "machine_estimate_not_listening_verified",
+  "phrases": [
+    {
+      "scene": 1,
+      "text": "我要送你日不落的想念",
+      "window": [
+        53.8,
+        59.15
+      ],
+      "words": [
+        {
+          "text": "我要",
+          "sourceStart": 53.8,
+          "sourceEnd": 55.96,
+          "probability": 0.3349
+        },
+        {
+          "text": "送",
+          "sourceStart": 55.96,
+          "sourceEnd": 56.26,
+          "probability": 0.1183
+        },
+        {
+          "text": "你",
+          "sourceStart": 56.26,
+          "sourceEnd": 56.5,
+          "probability": 0.9607
+        },
+        {
+          "text": "日",
+          "sourceStart": 56.5,
+          "sourceEnd": 56.76,
+          "probability": 0.0896
+        },
+        {
+          "text": "不",
+          "sourceStart": 56.76,
+          "sourceEnd": 57.16,
+          "probability": 0.0141
+        },
+        {
+          "text": "落",
+          "sourceStart": 57.16,
+          "sourceEnd": 57.74,
+          "probability": 0.0095
+        },
+        {
+          "text": "的",
+          "sourceStart": 57.74,
+          "sourceEnd": 58.08,
+          "probability": 0.8699
+        },
+        {
+          "text": "想",
+          "sourceStart": 58.08,
+          "sourceEnd": 58.4,
+          "probability": 0.1892
+        },
+        {
+          "text": "念",
+          "sourceStart": 58.4,
+          "sourceEnd": 58.86,
+          "probability": 0.9981
+        }
+      ],
+      "glyphs": [
+        {
+          "text": "我",
+          "sourceStart": 53.8,
+          "sourceEnd": 55.96,
+          "probability": 0.3349,
+          "sharedToken": true,
+          "reviewRequired": true
+        },
+        {
+          "text": "要",
+          "sourceStart": 53.8,
+          "sourceEnd": 55.96,
+          "probability": 0.3349,
+          "sharedToken": true,
+          "reviewRequired": true
+        },
+        {
+          "text": "送",
+          "sourceStart": 55.96,
+          "sourceEnd": 56.26,
+          "probability": 0.1183,
+          "sharedToken": false,
+          "reviewRequired": true
+        },
+        {
+          "text": "你",
+          "sourceStart": 56.26,
+          "sourceEnd": 56.5,
+          "probability": 0.9607,
+          "sharedToken": false,
+          "reviewRequired": false
+        },
+        {
+          "text": "日",
+          "sourceStart": 56.5,
+          "sourceEnd": 56.76,
+          "probability": 0.0896,
+          "sharedToken": false,
+          "reviewRequired": true
+        },
+        {
+          "text": "不",
+          "sourceStart": 56.76,
+          "sourceEnd": 57.16,
+          "probability": 0.0141,
+          "sharedToken": false,
+          "reviewRequired": true
+        },
+        {
+          "text": "落",
+          "sourceStart": 57.16,
+          "sourceEnd": 57.74,
+          "probability": 0.0095,
+          "sharedToken": false,
+          "reviewRequired": true
+        },
+        {
+          "text": "的",
+          "sourceStart": 57.74,
+          "sourceEnd": 58.08,
+          "probability": 0.8699,
+          "sharedToken": false,
+          "reviewRequired": false
+        },
+        {
+          "text": "想",
+          "sourceStart": 58.08,
+          "sourceEnd": 58.4,
+          "probability": 0.1892,
+          "sharedToken": false,
+          "reviewRequired": true
+        },
+        {
+          "text": "念",
+          "sourceStart": 58.4,
+          "sourceEnd": 58.86,
+          "probability": 0.9981,
+          "sharedToken": false,
+          "reviewRequired": false
+        }
+      ]
+    },
+    {
+      "scene": 2,
+      "text": "寄出代表爱的明信片",
+      "window": [
+        58.5,
+        63.05
+      ],
+      "words": [
+        {
+          "text": "寄",
+          "sourceStart": 58.5,
+          "sourceEnd": 59.32,
+          "probability": 0.0375
+        },
+        {
+          "text": "出",
+          "sourceStart": 59.32,
+          "sourceEnd": 59.78,
+          "probability": 0.4795
+        },
+        {
+          "text": "代",
+          "sourceStart": 59.78,
+          "sourceEnd": 60.04,
+          "probability": 0.0038
+        },
+        {
+          "text": "表",
+          "sourceStart": 60.04,
+          "sourceEnd": 60.32,
+          "probability": 0.8958
+        },
+        {
+          "text": "爱",
+          "sourceStart": 60.32,
+          "sourceEnd": 60.7,
+          "probability": 0.0783
+        },
+        {
+          "text": "的",
+          "sourceStart": 60.7,
+          "sourceEnd": 61.04,
+          "probability": 0.4466
+        },
+        {
+          "text": "明",
+          "sourceStart": 61.04,
+          "sourceEnd": 61.46,
+          "probability": 0.0703
+        },
+        {
+          "text": "信",
+          "sourceStart": 61.46,
+          "sourceEnd": 61.84,
+          "probability": 0.0516
+        },
+        {
+          "text": "片",
+          "sourceStart": 61.84,
+          "sourceEnd": 62.8,
+          "probability": 0.0103
+        }
+      ],
+      "glyphs": [
+        {
+          "text": "寄",
+          "sourceStart": 58.5,
+          "sourceEnd": 59.32,
+          "probability": 0.0375,
+          "sharedToken": false,
+          "reviewRequired": true
+        },
+        {
+          "text": "出",
+          "sourceStart": 59.32,
+          "sourceEnd": 59.78,
+          "probability": 0.4795,
+          "sharedToken": false,
+          "reviewRequired": true
+        },
+        {
+          "text": "代",
+          "sourceStart": 59.78,
+          "sourceEnd": 60.04,
+          "probability": 0.0038,
+          "sharedToken": false,
+          "reviewRequired": true
+        },
+        {
+          "text": "表",
+          "sourceStart": 60.04,
+          "sourceEnd": 60.32,
+          "probability": 0.8958,
+          "sharedToken": false,
+          "reviewRequired": false
+        },
+        {
+          "text": "爱",
+          "sourceStart": 60.32,
+          "sourceEnd": 60.7,
+          "probability": 0.0783,
+          "sharedToken": false,
+          "reviewRequired": true
+        },
+        {
+          "text": "的",
+          "sourceStart": 60.7,
+          "sourceEnd": 61.04,
+          "probability": 0.4466,
+          "sharedToken": false,
+          "reviewRequired": true
+        },
+        {
+          "text": "明",
+          "sourceStart": 61.04,
+          "sourceEnd": 61.46,
+          "probability": 0.0703,
+          "sharedToken": false,
+          "reviewRequired": true
+        },
+        {
+          "text": "信",
+          "sourceStart": 61.46,
+          "sourceEnd": 61.84,
+          "probability": 0.0516,
+          "sharedToken": false,
+          "reviewRequired": true
+        },
+        {
+          "text": "片",
+          "sourceStart": 61.84,
+          "sourceEnd": 62.8,
+          "probability": 0.0103,
+          "sharedToken": false,
+          "reviewRequired": true
+        }
+      ]
+    },
+    {
+      "scene": 3,
+      "text": "我要送你日不落的爱恋",
+      "window": [
+        62.3,
+        66.8
+      ],
+      "words": [
+        {
+          "text": "我要",
+          "sourceStart": 62.3,
+          "sourceEnd": 63.44,
+          "probability": 0.1142
+        },
+        {
+          "text": "送",
+          "sourceStart": 63.44,
+          "sourceEnd": 63.78,
+          "probability": 0.7542
+        },
+        {
+          "text": "你",
+          "sourceStart": 63.78,
+          "sourceEnd": 64.0,
+          "probability": 0.8557
+        },
+        {
+          "text": "日",
+          "sourceStart": 64.0,
+          "sourceEnd": 64.36,
+          "probability": 0.2394
+        },
+        {
+          "text": "不",
+          "sourceStart": 64.36,
+          "sourceEnd": 64.74,
+          "probability": 0.1161
+        },
+        {
+          "text": "落",
+          "sourceStart": 64.74,
+          "sourceEnd": 65.26,
+          "probability": 0.004
+        },
+        {
+          "text": "的",
+          "sourceStart": 65.26,
+          "sourceEnd": 65.64,
+          "probability": 0.8387
+        },
+        {
+          "text": "爱",
+          "sourceStart": 65.64,
+          "sourceEnd": 65.96,
+          "probability": 0.0582
+        },
+        {
+          "text": "恋",
+          "sourceStart": 65.96,
+          "sourceEnd": 66.64,
+          "probability": 0.4191
+        }
+      ],
+      "glyphs": [
+        {
+          "text": "我",
+          "sourceStart": 62.3,
+          "sourceEnd": 63.44,
+          "probability": 0.1142,
+          "sharedToken": true,
+          "reviewRequired": true
+        },
+        {
+          "text": "要",
+          "sourceStart": 62.3,
+          "sourceEnd": 63.44,
+          "probability": 0.1142,
+          "sharedToken": true,
+          "reviewRequired": true
+        },
+        {
+          "text": "送",
+          "sourceStart": 63.44,
+          "sourceEnd": 63.78,
+          "probability": 0.7542,
+          "sharedToken": false,
+          "reviewRequired": false
+        },
+        {
+          "text": "你",
+          "sourceStart": 63.78,
+          "sourceEnd": 64.0,
+          "probability": 0.8557,
+          "sharedToken": false,
+          "reviewRequired": false
+        },
+        {
+          "text": "日",
+          "sourceStart": 64.0,
+          "sourceEnd": 64.36,
+          "probability": 0.2394,
+          "sharedToken": false,
+          "reviewRequired": true
+        },
+        {
+          "text": "不",
+          "sourceStart": 64.36,
+          "sourceEnd": 64.74,
+          "probability": 0.1161,
+          "sharedToken": false,
+          "reviewRequired": true
+        },
+        {
+          "text": "落",
+          "sourceStart": 64.74,
+          "sourceEnd": 65.26,
+          "probability": 0.004,
+          "sharedToken": false,
+          "reviewRequired": true
+        },
+        {
+          "text": "的",
+          "sourceStart": 65.26,
+          "sourceEnd": 65.64,
+          "probability": 0.8387,
+          "sharedToken": false,
+          "reviewRequired": false
+        },
+        {
+          "text": "爱",
+          "sourceStart": 65.64,
+          "sourceEnd": 65.96,
+          "probability": 0.0582,
+          "sharedToken": false,
+          "reviewRequired": true
+        },
+        {
+          "text": "恋",
+          "sourceStart": 65.96,
+          "sourceEnd": 66.64,
+          "probability": 0.4191,
+          "sharedToken": false,
+          "reviewRequired": true
+        }
+      ]
+    },
+    {
+      "scene": 4,
+      "text": "心牵着心把世界走遍",
+      "window": [
+        66.0,
+        70.1
+      ],
+      "words": [
+        {
+          "text": "心",
+          "sourceStart": 66.0,
+          "sourceEnd": 66.86,
+          "probability": 0.0145
+        },
+        {
+          "text": "牵",
+          "sourceStart": 66.86,
+          "sourceEnd": 67.24,
+          "probability": 0.2248
+        },
+        {
+          "text": "着",
+          "sourceStart": 67.24,
+          "sourceEnd": 67.46,
+          "probability": 0.2713
+        },
+        {
+          "text": "心",
+          "sourceStart": 67.46,
+          "sourceEnd": 67.7,
+          "probability": 0.6724
+        },
+        {
+          "text": "把",
+          "sourceStart": 67.7,
+          "sourceEnd": 68.08,
+          "probability": 0.2221
+        },
+        {
+          "text": "世界",
+          "sourceStart": 68.08,
+          "sourceEnd": 68.82,
+          "probability": 0.6191
+        },
+        {
+          "text": "走",
+          "sourceStart": 68.82,
+          "sourceEnd": 69.4,
+          "probability": 0.0129
+        },
+        {
+          "text": "遍",
+          "sourceStart": 69.4,
+          "sourceEnd": 69.98,
+          "probability": 0.3721
+        }
+      ],
+      "glyphs": [
+        {
+          "text": "心",
+          "sourceStart": 66.0,
+          "sourceEnd": 66.86,
+          "probability": 0.0145,
+          "sharedToken": false,
+          "reviewRequired": true
+        },
+        {
+          "text": "牵",
+          "sourceStart": 66.86,
+          "sourceEnd": 67.24,
+          "probability": 0.2248,
+          "sharedToken": false,
+          "reviewRequired": true
+        },
+        {
+          "text": "着",
+          "sourceStart": 67.24,
+          "sourceEnd": 67.46,
+          "probability": 0.2713,
+          "sharedToken": false,
+          "reviewRequired": true
+        },
+        {
+          "text": "心",
+          "sourceStart": 67.46,
+          "sourceEnd": 67.7,
+          "probability": 0.6724,
+          "sharedToken": false,
+          "reviewRequired": false
+        },
+        {
+          "text": "把",
+          "sourceStart": 67.7,
+          "sourceEnd": 68.08,
+          "probability": 0.2221,
+          "sharedToken": false,
+          "reviewRequired": true
+        },
+        {
+          "text": "世",
+          "sourceStart": 68.08,
+          "sourceEnd": 68.82,
+          "probability": 0.6191,
+          "sharedToken": true,
+          "reviewRequired": true
+        },
+        {
+          "text": "界",
+          "sourceStart": 68.08,
+          "sourceEnd": 68.82,
+          "probability": 0.6191,
+          "sharedToken": true,
+          "reviewRequired": true
+        },
+        {
+          "text": "走",
+          "sourceStart": 68.82,
+          "sourceEnd": 69.4,
+          "probability": 0.0129,
+          "sharedToken": false,
+          "reviewRequired": true
+        },
+        {
+          "text": "遍",
+          "sourceStart": 69.4,
+          "sourceEnd": 69.98,
+          "probability": 0.3721,
+          "sharedToken": false,
+          "reviewRequired": true
+        }
+      ]
+    },
+    {
+      "scene": 5,
+      "text": "你就是庆典你就是晴天",
+      "window": [
+        69.8,
+        74.25
+      ],
+      "words": [
+        {
+          "text": "你",
+          "sourceStart": 69.8,
+          "sourceEnd": 70.58,
+          "probability": 0.6566
+        },
+        {
+          "text": "就是",
+          "sourceStart": 70.58,
+          "sourceEnd": 71.02,
+          "probability": 0.4282
+        },
+        {
+          "text": "庆",
+          "sourceStart": 71.02,
+          "sourceEnd": 71.46,
+          "probability": 0.4647
+        },
+        {
+          "text": "典",
+          "sourceStart": 71.46,
+          "sourceEnd": 72.22,
+          "probability": 0.3665
+        },
+        {
+          "text": "你",
+          "sourceStart": 72.22,
+          "sourceEnd": 72.44,
+          "probability": 0.7607
+        },
+        {
+          "text": "就是",
+          "sourceStart": 72.44,
+          "sourceEnd": 72.98,
+          "probability": 0.8985
+        },
+        {
+          "text": "晴",
+          "sourceStart": 72.98,
+          "sourceEnd": 73.42,
+          "probability": 0.3965
+        },
+        {
+          "text": "天",
+          "sourceStart": 73.42,
+          "sourceEnd": 73.68,
+          "probability": 0.5187
+        }
+      ],
+      "glyphs": [
+        {
+          "text": "你",
+          "sourceStart": 69.8,
+          "sourceEnd": 70.58,
+          "probability": 0.6566,
+          "sharedToken": false,
+          "reviewRequired": true
+        },
+        {
+          "text": "就",
+          "sourceStart": 70.58,
+          "sourceEnd": 71.02,
+          "probability": 0.4282,
+          "sharedToken": true,
+          "reviewRequired": true
+        },
+        {
+          "text": "是",
+          "sourceStart": 70.58,
+          "sourceEnd": 71.02,
+          "probability": 0.4282,
+          "sharedToken": true,
+          "reviewRequired": true
+        },
+        {
+          "text": "庆",
+          "sourceStart": 71.02,
+          "sourceEnd": 71.46,
+          "probability": 0.4647,
+          "sharedToken": false,
+          "reviewRequired": true
+        },
+        {
+          "text": "典",
+          "sourceStart": 71.46,
+          "sourceEnd": 72.22,
+          "probability": 0.3665,
+          "sharedToken": false,
+          "reviewRequired": true
+        },
+        {
+          "text": "你",
+          "sourceStart": 72.22,
+          "sourceEnd": 72.44,
+          "probability": 0.7607,
+          "sharedToken": false,
+          "reviewRequired": false
+        },
+        {
+          "text": "就",
+          "sourceStart": 72.44,
+          "sourceEnd": 72.98,
+          "probability": 0.8985,
+          "sharedToken": true,
+          "reviewRequired": true
+        },
+        {
+          "text": "是",
+          "sourceStart": 72.44,
+          "sourceEnd": 72.98,
+          "probability": 0.8985,
+          "sharedToken": true,
+          "reviewRequired": true
+        },
+        {
+          "text": "晴",
+          "sourceStart": 72.98,
+          "sourceEnd": 73.42,
+          "probability": 0.3965,
+          "sharedToken": false,
+          "reviewRequired": true
+        },
+        {
+          "text": "天",
+          "sourceStart": 73.42,
+          "sourceEnd": 73.68,
+          "probability": 0.5187,
+          "sharedToken": false,
+          "reviewRequired": false
+        }
+      ]
+    },
+    {
+      "scene": 6,
+      "text": "我的爱未眠我的爱未眠",
+      "window": [
+        73.5,
+        77.8
+      ],
+      "words": [
+        {
+          "text": "我的",
+          "sourceStart": 73.5,
+          "sourceEnd": 74.68,
+          "probability": 0.0164
+        },
+        {
+          "text": "爱",
+          "sourceStart": 74.68,
+          "sourceEnd": 75.04,
+          "probability": 0.2518
+        },
+        {
+          "text": "未",
+          "sourceStart": 75.04,
+          "sourceEnd": 75.24,
+          "probability": 0.0201
+        },
+        {
+          "text": "眠",
+          "sourceStart": 75.24,
+          "sourceEnd": 76.48,
+          "probability": 0.3432
+        },
+        {
+          "text": "我的",
+          "sourceStart": 76.48,
+          "sourceEnd": 77.2,
+          "probability": 0.0042
+        },
+        {
+          "text": "爱",
+          "sourceStart": 77.2,
+          "sourceEnd": 77.58,
+          "probability": 0.8801
+        },
+        {
+          "text": "未",
+          "sourceStart": 77.58,
+          "sourceEnd": 77.58,
+          "probability": 0.7417
+        },
+        {
+          "text": "眠",
+          "sourceStart": 77.58,
+          "sourceEnd": 77.6,
+          "probability": 0.9808
+        }
+      ],
+      "glyphs": [
+        {
+          "text": "我",
+          "sourceStart": 73.5,
+          "sourceEnd": 74.68,
+          "probability": 0.0164,
+          "sharedToken": true,
+          "reviewRequired": true
+        },
+        {
+          "text": "的",
+          "sourceStart": 73.5,
+          "sourceEnd": 74.68,
+          "probability": 0.0164,
+          "sharedToken": true,
+          "reviewRequired": true
+        },
+        {
+          "text": "爱",
+          "sourceStart": 74.68,
+          "sourceEnd": 75.04,
+          "probability": 0.2518,
+          "sharedToken": false,
+          "reviewRequired": true
+        },
+        {
+          "text": "未",
+          "sourceStart": 75.04,
+          "sourceEnd": 75.24,
+          "probability": 0.0201,
+          "sharedToken": false,
+          "reviewRequired": true
+        },
+        {
+          "text": "眠",
+          "sourceStart": 75.24,
+          "sourceEnd": 76.48,
+          "probability": 0.3432,
+          "sharedToken": false,
+          "reviewRequired": true
+        },
+        {
+          "text": "我",
+          "sourceStart": 76.48,
+          "sourceEnd": 77.2,
+          "probability": 0.0042,
+          "sharedToken": true,
+          "reviewRequired": true
+        },
+        {
+          "text": "的",
+          "sourceStart": 76.48,
+          "sourceEnd": 77.2,
+          "probability": 0.0042,
+          "sharedToken": true,
+          "reviewRequired": true
+        },
+        {
+          "text": "爱",
+          "sourceStart": 77.2,
+          "sourceEnd": 77.58,
+          "probability": 0.8801,
+          "sharedToken": false,
+          "reviewRequired": false
+        },
+        {
+          "text": "未",
+          "sourceStart": 77.58,
+          "sourceEnd": 77.58,
+          "probability": 0.7417,
+          "sharedToken": false,
+          "reviewRequired": true
+        },
+        {
+          "text": "眠",
+          "sourceStart": 77.58,
+          "sourceEnd": 77.6,
+          "probability": 0.9808,
+          "sharedToken": false,
+          "reviewRequired": false
+        }
+      ]
+    },
+    {
+      "scene": 7,
+      "text": "不落的想念飞在你身边",
+      "window": [
+        77.2,
+        81.7
+      ],
+      "words": [
+        {
+          "text": "不",
+          "sourceStart": 77.2,
+          "sourceEnd": 78.14,
+          "probability": 0.4578
+        },
+        {
+          "text": "落",
+          "sourceStart": 78.14,
+          "sourceEnd": 78.5,
+          "probability": 0.0125
+        },
+        {
+          "text": "的",
+          "sourceStart": 78.5,
+          "sourceEnd": 78.7,
+          "probability": 0.5455
+        },
+        {
+          "text": "想",
+          "sourceStart": 78.7,
+          "sourceEnd": 78.94,
+          "probability": 0.5609
+        },
+        {
+          "text": "念",
+          "sourceStart": 78.94,
+          "sourceEnd": 79.5,
+          "probability": 0.9861
+        },
+        {
+          "text": "飞",
+          "sourceStart": 79.5,
+          "sourceEnd": 80.02,
+          "probability": 0.5007
+        },
+        {
+          "text": "在",
+          "sourceStart": 80.02,
+          "sourceEnd": 80.38,
+          "probability": 0.9459
+        },
+        {
+          "text": "你",
+          "sourceStart": 80.38,
+          "sourceEnd": 80.6,
+          "probability": 0.9602
+        },
+        {
+          "text": "身",
+          "sourceStart": 80.6,
+          "sourceEnd": 80.84,
+          "probability": 0.9957
+        },
+        {
+          "text": "边",
+          "sourceStart": 80.84,
+          "sourceEnd": 81.24,
+          "probability": 0.1064
+        }
+      ],
+      "glyphs": [
+        {
+          "text": "不",
+          "sourceStart": 77.2,
+          "sourceEnd": 78.14,
+          "probability": 0.4578,
+          "sharedToken": false,
+          "reviewRequired": true
+        },
+        {
+          "text": "落",
+          "sourceStart": 78.14,
+          "sourceEnd": 78.5,
+          "probability": 0.0125,
+          "sharedToken": false,
+          "reviewRequired": true
+        },
+        {
+          "text": "的",
+          "sourceStart": 78.5,
+          "sourceEnd": 78.7,
+          "probability": 0.5455,
+          "sharedToken": false,
+          "reviewRequired": false
+        },
+        {
+          "text": "想",
+          "sourceStart": 78.7,
+          "sourceEnd": 78.94,
+          "probability": 0.5609,
+          "sharedToken": false,
+          "reviewRequired": false
+        },
+        {
+          "text": "念",
+          "sourceStart": 78.94,
+          "sourceEnd": 79.5,
+          "probability": 0.9861,
+          "sharedToken": false,
+          "reviewRequired": false
+        },
+        {
+          "text": "飞",
+          "sourceStart": 79.5,
+          "sourceEnd": 80.02,
+          "probability": 0.5007,
+          "sharedToken": false,
+          "reviewRequired": false
+        },
+        {
+          "text": "在",
+          "sourceStart": 80.02,
+          "sourceEnd": 80.38,
+          "probability": 0.9459,
+          "sharedToken": false,
+          "reviewRequired": false
+        },
+        {
+          "text": "你",
+          "sourceStart": 80.38,
+          "sourceEnd": 80.6,
+          "probability": 0.9602,
+          "sharedToken": false,
+          "reviewRequired": false
+        },
+        {
+          "text": "身",
+          "sourceStart": 80.6,
+          "sourceEnd": 80.84,
+          "probability": 0.9957,
+          "sharedToken": false,
+          "reviewRequired": false
+        },
+        {
+          "text": "边",
+          "sourceStart": 80.84,
+          "sourceEnd": 81.24,
+          "probability": 0.1064,
+          "sharedToken": false,
+          "reviewRequired": true
+        }
+      ]
+    },
+    {
+      "scene": 8,
+      "text": "我的爱未眠",
+      "window": [
+        81.3,
+        84.7
+      ],
+      "words": [
+        {
+          "text": "我的",
+          "sourceStart": 81.3,
+          "sourceEnd": 82.22,
+          "probability": 0.0189
+        },
+        {
+          "text": "爱",
+          "sourceStart": 82.22,
+          "sourceEnd": 82.52,
+          "probability": 0.3337
+        },
+        {
+          "text": "未",
+          "sourceStart": 82.52,
+          "sourceEnd": 82.74,
+          "probability": 0.0068
+        },
+        {
+          "text": "眠",
+          "sourceStart": 82.74,
+          "sourceEnd": 83.32,
+          "probability": 0.3025
+        }
+      ],
+      "glyphs": [
+        {
+          "text": "我",
+          "sourceStart": 81.3,
+          "sourceEnd": 82.22,
+          "probability": 0.0189,
+          "sharedToken": true,
+          "reviewRequired": true
+        },
+        {
+          "text": "的",
+          "sourceStart": 81.3,
+          "sourceEnd": 82.22,
+          "probability": 0.0189,
+          "sharedToken": true,
+          "reviewRequired": true
+        },
+        {
+          "text": "爱",
+          "sourceStart": 82.22,
+          "sourceEnd": 82.52,
+          "probability": 0.3337,
+          "sharedToken": false,
+          "reviewRequired": true
+        },
+        {
+          "text": "未",
+          "sourceStart": 82.52,
+          "sourceEnd": 82.74,
+          "probability": 0.0068,
+          "sharedToken": false,
+          "reviewRequired": true
+        },
+        {
+          "text": "眠",
+          "sourceStart": 82.74,
+          "sourceEnd": 83.32,
+          "probability": 0.3025,
+          "sharedToken": false,
+          "reviewRequired": true
+        }
+      ]
+    }
+  ]
+}

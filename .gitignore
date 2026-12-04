@@ -1,0 +1,3 @@
+.python-deps/
+.model-cache/
+__pycache__/

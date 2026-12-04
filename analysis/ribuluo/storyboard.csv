@@ -1,0 +1,10 @@
+﻿id,text,sourceFrom,sourceTo,from,duration,emotion,action,layout,ui,transition,timingStatus
+0,,53.25,54.75,0,90,准备启动,角色从终端探头，拍下开关,右侧小太阳待机，左侧终端留白,SUN_SERVICE / READY,黑场硬入，终端两次跳字,draft_audio_and_lrc_not_listening_verified
+1,我要送你日不落的想念,54.75,58.983333333333334,90,254,期待与明亮,角色仰头启动像素太阳，向上挥手,日不落占主要画面，想念置于蓝色短条,send() / QUEUED,金黄色方块从太阳展开，顿挫放大,draft_audio_and_lrc_not_listening_verified
+2,寄出代表爱的明信片,58.983333333333334,62.81666666666666,344,230,认真与羞涩,角色托起明信片，盖心形邮戳,明信片巨字与卡片错位叠放，寄出代表爱的保留在上行,POSTCARD / SENT,米白硬切，邮戳冲击，卡片侧向飞出,draft_audio_and_lrc_not_listening_verified
+3,我要送你日不落的爱恋,62.81666666666666,66.65,574,230,收到回应,角色轻轻缩腿，收到一颗像素心,日不落的爱恋分两行，爱恋用粉色与黑色挤出,CONNECTED / 1 NEW MESSAGE,蓝白斜分屏推出，回应窗连续弹出,draft_audio_and_lrc_not_listening_verified
+4,心牵着心把世界走遍,66.65,70.3,804,219,一起出发,同一角色带小行李沿节点奔跑，终点挥手,心牵着心与世界走遍上下呼应，地图只用简化节点,ROUTE / TOGETHER,路径逐格点亮，跟随镜头小幅平移,draft_audio_and_lrc_not_listening_verified
+5,你就是庆典你就是晴天,70.3,74.0,1023,222,开心与庆祝,角色双脚跳起，金黄太阳随晴天亮起,庆典与晴天按短句替换，巨型伪立体字,CELEBRATE / SUNNY,蓝黄硬切，分句顿挫缩放，像素彩纸,draft_audio_and_lrc_not_listening_verified
+6,我的爱未眠我的爱未眠,74.0,77.66666666666667,1245,220,温柔与持续陪伴,角色靠近镜头睁眼守候，轻微粉色腮红,我的爱未眠黑底白字，爱为粉色；回声用独立小窗,STILL_HERE / ONLINE,忽然近景，叠加回应弹窗，不使用报错文案,draft_audio_and_lrc_not_listening_verified
+7,不落的想念飞在你身边,77.66666666666667,81.4,1465,224,轻快的想念,角色抛出有像素翅膀的信封，沿弧线接回,不落的想念在左上，飞在你身边逐词接入下行,MESSAGE / DELIVERED,米白硬切，蓝色色块扫过，信封转向,draft_audio_and_lrc_not_listening_verified
+8,我的爱未眠,81.4,84.75,1689,201,安心收束,角色落地挥手，太阳保持点亮,我的爱未眠居中，尾音后只保留角色与太阳,SUN_SERVICE / ALWAYS_ON,大字弹入后稳定，收束不添无关歌词,draft_audio_and_lrc_not_listening_verified

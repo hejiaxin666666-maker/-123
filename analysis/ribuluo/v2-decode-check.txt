@@ -1,0 +1,29 @@
+Input #0, matroska,webm, from 'previews/ribuluo-v2.webm':
+  Metadata:
+    COMMENT         : Made with Remotion 4.0.539
+    ENCODER         : Lavf61.7.100
+  Duration: 00:00:31.51, start: -0.007000, bitrate: 4219 kb/s
+  Stream #0:0: Video: vp8, yuv420p(pc, bt470bg/unknown/unknown, progressive), 1280x720, SAR 1:1 DAR 16:9, 60 fps, 60 tbr, 1k tbn
+      Metadata:
+        DURATION        : 00:00:31.499000000
+  Stream #0:1: Audio: opus, 48000 Hz, stereo, fltp
+      Metadata:
+        DURATION        : 00:00:31.508000000
+Stream mapping:
+  Stream #0:0 -> #0:0 (vp8 (native) -> wrapped_avframe (native))
+  Stream #0:1 -> #0:1 (opus (native) -> pcm_s16le (native))
+Press [q] to stop, [?] for help
+Output #0, null, to 'pipe:':
+  Metadata:
+    COMMENT         : Made with Remotion 4.0.539
+    encoder         : Lavf61.7.100
+  Stream #0:0: Video: wrapped_avframe, yuv420p(tv, bt470bg/unknown/unknown, progressive), 1280x720 [SAR 1:1 DAR 16:9], q=2-31, 200 kb/s, 60 fps, 60 tbn
+      Metadata:
+        DURATION        : 00:00:31.499000000
+        encoder         : Lavc61.19.100 wrapped_avframe
+  Stream #0:1: Audio: pcm_s16le, 48000 Hz, stereo, s16, 1536 kb/s
+      Metadata:
+        DURATION        : 00:00:31.508000000
+        encoder         : Lavc61.19.100 pcm_s16le
+[out#0/null @ 0000027d92331800] video:812KiB audio:5906KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame= 1890 fps=0.0 q=-0.0 Lsize=N/A time=00:00:31.50 bitrate=N/A speed= 102x    

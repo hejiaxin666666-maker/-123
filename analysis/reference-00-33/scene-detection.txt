@@ -1,0 +1,64 @@
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'D:\xwechat_files\wxid_gjhyyeb5ywtg12_273d\msg\video\2026-10\6c7bbbed030cdab41aed3627f3d05272.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    comment         : vid:v0d00fg10000db11jf7og65o352nb1q0
+    encoder         : Lavf58.76.100
+  Duration: 00:00:36.32, start: 0.000000, bitrate: 1567 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1280x720 [SAR 1:1 DAR 16:9], 1429 kb/s, 57.60 fps, 60 tbr, 15360 tbn (default)
+      Metadata:
+        handler_name    : VideoHandler
+        vendor_id       : [0][0][0][0]
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 44100 Hz, stereo, fltp, 128 kb/s (default)
+      Metadata:
+        handler_name    : SoundHandler
+        vendor_id       : [0][0][0][0]
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> mjpeg (native))
+Press [q] to stop, [?] for help
+[Parsed_showinfo_1 @ 0000021f8504bfc0] config in time_base: 1/15360, frame_rate: 60/1
+[Parsed_showinfo_1 @ 0000021f8504bfc0] config out time_base: 0/0, frame_rate: 0/0
+[Parsed_showinfo_1 @ 0000021f8504bfc0] n:   0 pts:  48640 pts_time:3.166667 duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:1280x720 i:P iskey:0 type:P checksum:8255B0CA plane_checksum:[E1E4722A 7598B9B4 BC1484DD] mean:[58 127 129] stdev:[38.1 2.7 4.3]
+[Parsed_showinfo_1 @ 0000021f8504bfc0] color_range:unknown color_space:unknown color_primaries:unknown color_trc:unknown
+Output #0, image2, to 'C:\Users\19413\Documents\ChatGPT\一屋饭香\analysis\reference-00-33\change-%03d.jpg':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    comment         : vid:v0d00fg10000db11jf7og65o352nb1q0
+    encoder         : Lavf61.7.100
+  Stream #0:0(und): Video: mjpeg, yuv420p(pc, progressive), 640x360 [SAR 1:1 DAR 16:9], q=2-31, 200 kb/s, 60 fps, 60 tbn (default)
+      Metadata:
+        handler_name    : VideoHandler
+        vendor_id       : [0][0][0][0]
+        encoder         : Lavc61.19.100 mjpeg
+      Side data:
+        cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+[Parsed_showinfo_1 @ 0000021f8504bfc0] n:   1 pts:  84224 pts_time:5.483333 duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:1280x720 i:P iskey:0 type:P checksum:5E10A392 plane_checksum:[8E6C5252 7ECC1DD2 67A8336E] mean:[139 116 146] stdev:[35.4 6.9 11.8]
+[Parsed_showinfo_1 @ 0000021f8504bfc0] color_range:unknown color_space:unknown color_primaries:unknown color_trc:unknown
+[Parsed_showinfo_1 @ 0000021f8504bfc0] n:   2 pts: 100096 pts_time:6.516667 duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:1280x720 i:P iskey:0 type:P checksum:8179DA0A plane_checksum:[6E852EAF 70D8878A D80C23D1] mean:[89 122 137] stdev:[52.8 4.3 6.9]
+[Parsed_showinfo_1 @ 0000021f8504bfc0] color_range:unknown color_space:unknown color_primaries:unknown color_trc:unknown
+[Parsed_showinfo_1 @ 0000021f8504bfc0] n:   3 pts: 100352 pts_time:6.533333 duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:1280x720 i:P iskey:1 type:I checksum:5DE68123 plane_checksum:[6FE13269 62337045 C804DE66] mean:[126 114 150] stdev:[53.8 11.1 18.1]
+[Parsed_showinfo_1 @ 0000021f8504bfc0] color_range:unknown color_space:unknown color_primaries:unknown color_trc:unknown
+[Parsed_showinfo_1 @ 0000021f8504bfc0] n:   4 pts: 129536 pts_time:8.433333 duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:1280x720 i:P iskey:1 type:I checksum:F3D38AF9 plane_checksum:[44E0BBA4 D5E941CB 2BEC8D7B] mean:[61 123 132] stdev:[54.8 9.1 8.4]
+[Parsed_showinfo_1 @ 0000021f8504bfc0] color_range:unknown color_space:unknown color_primaries:unknown color_trc:unknown
+[Parsed_showinfo_1 @ 0000021f8504bfc0] n:   5 pts: 136960 pts_time:8.916667 duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:1280x720 i:P iskey:1 type:I checksum:AF970BF5 plane_checksum:[3AAF8F34 E4426B4F 158F1163] mean:[200 129 127] stdev:[22.4 1.8 2.4]
+[Parsed_showinfo_1 @ 0000021f8504bfc0] color_range:unknown color_space:unknown color_primaries:unknown color_trc:unknown
+[Parsed_showinfo_1 @ 0000021f8504bfc0] n:   6 pts: 147200 pts_time:9.583333 duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:1280x720 i:P iskey:0 type:P checksum:202B38D5 plane_checksum:[F5C90D9F BEFBD036 17FD5AF1] mean:[116 150 124] stdev:[26.7 38.0 27.1]
+[Parsed_showinfo_1 @ 0000021f8504bfc0] color_range:unknown color_space:unknown color_primaries:unknown color_trc:unknown
+[Parsed_showinfo_1 @ 0000021f8504bfc0] n:   7 pts: 163328 pts_time:10.633333 duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:1280x720 i:P iskey:0 type:P checksum:5672C496 plane_checksum:[3B08C45A C9D27626 A7E98A07] mean:[173 135 126] stdev:[56.9 18.5 11.8]
+[Parsed_showinfo_1 @ 0000021f8504bfc0] color_range:unknown color_space:unknown color_primaries:unknown color_trc:unknown
+[Parsed_showinfo_1 @ 0000021f8504bfc0] n:   8 pts: 370176 pts_time:24.1    duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:1280x720 i:P iskey:1 type:I checksum:1593F968 plane_checksum:[343706C3 C18346F5 4BBCABB0] mean:[125 147 122] stdev:[21.9 13.2 11.7]
+[Parsed_showinfo_1 @ 0000021f8504bfc0] color_range:unknown color_space:unknown color_primaries:unknown color_trc:unknown
+[Parsed_showinfo_1 @ 0000021f8504bfc0] n:   9 pts: 374016 pts_time:24.35   duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:1280x720 i:P iskey:0 type:P checksum:B2DEAA19 plane_checksum:[405E7821 FCFA5595 7692DC54] mean:[119 127 142] stdev:[23.1 7.8 10.0]
+[Parsed_showinfo_1 @ 0000021f8504bfc0] color_range:unknown color_space:unknown color_primaries:unknown color_trc:unknown
+[Parsed_showinfo_1 @ 0000021f8504bfc0] n:  10 pts: 377856 pts_time:24.6    duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:1280x720 i:P iskey:0 type:P checksum:6E3518E8 plane_checksum:[271DB383 E018BE70 58D5A6D7] mean:[119 120 142] stdev:[29.1 9.9 13.2]
+[Parsed_showinfo_1 @ 0000021f8504bfc0] color_range:unknown color_space:unknown color_primaries:unknown color_trc:unknown
+[Parsed_showinfo_1 @ 0000021f8504bfc0] n:  11 pts: 476672 pts_time:31.033333 duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:1280x720 i:P iskey:0 type:P checksum:688F81F1 plane_checksum:[B7621857 0343193F 3E8F505B] mean:[118 123 135] stdev:[72.0 14.6 13.4]
+[Parsed_showinfo_1 @ 0000021f8504bfc0] color_range:unknown color_space:unknown color_primaries:unknown color_trc:unknown
+[Parsed_showinfo_1 @ 0000021f8504bfc0] n:  12 pts: 511232 pts_time:33.283333 duration:    256 duration_time:0.0166667 fmt:yuv420p cl:left sar:1/1 s:1280x720 i:P iskey:1 type:I checksum:EF058F27 plane_checksum:[87A56D49 22FD108E 52601150] mean:[55 135 125] stdev:[49.2 2.2 3.6]
+[Parsed_showinfo_1 @ 0000021f8504bfc0] color_range:unknown color_space:unknown color_primaries:unknown color_trc:unknown
+frame=   12 fps=0.0 q=3.0 size=N/A time=N/A bitrate=N/A speed=N/A    
+[out#0/image2 @ 0000021f84d85b00] video:262KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=   12 fps=0.0 q=3.0 Lsize=N/A time=00:00:31.05 bitrate=N/A speed=59.7x    

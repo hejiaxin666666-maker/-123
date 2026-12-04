@@ -1,0 +1,485 @@
+{
+  "model": "Systran/faster-whisper-base",
+  "method": "overlapping phrase windows; original source seconds",
+  "status": "machine_estimate_not_listening_verified",
+  "segments": [
+    {
+      "start": 55.02,
+      "end": 58.82,
+      "text": "我要送你日報 我要想念",
+      "words": [
+        {
+          "text": "我",
+          "start": 55.02,
+          "end": 55.68,
+          "probability": 0.2671303451061249
+        },
+        {
+          "text": "要",
+          "start": 55.68,
+          "end": 55.98,
+          "probability": 0.0882609486579895
+        },
+        {
+          "text": "送",
+          "start": 55.98,
+          "end": 56.26,
+          "probability": 0.3739391267299652
+        },
+        {
+          "text": "你",
+          "start": 56.26,
+          "end": 56.48,
+          "probability": 0.7453108429908752
+        },
+        {
+          "text": "日",
+          "start": 56.48,
+          "end": 56.76,
+          "probability": 0.7043008208274841
+        },
+        {
+          "text": "報",
+          "start": 56.76,
+          "end": 57.22,
+          "probability": 0.2963087558746338
+        },
+        {
+          "text": " 我",
+          "start": 57.22,
+          "end": 57.76,
+          "probability": 0.23149974644184113
+        },
+        {
+          "text": "要",
+          "start": 57.76,
+          "end": 58.04,
+          "probability": 0.6570808291435242
+        },
+        {
+          "text": "想",
+          "start": 58.04,
+          "end": 58.4,
+          "probability": 0.22373752295970917
+        },
+        {
+          "text": "念",
+          "start": 58.4,
+          "end": 58.82,
+          "probability": 0.9687707424163818
+        }
+      ]
+    },
+    {
+      "start": 58.3,
+      "end": 60.24,
+      "text": "明天日出大表",
+      "words": [
+        {
+          "text": "明",
+          "start": 58.3,
+          "end": 58.74,
+          "probability": 0.0025174033362418413
+        },
+        {
+          "text": "天",
+          "start": 58.74,
+          "end": 58.86,
+          "probability": 0.33741873502731323
+        },
+        {
+          "text": "日",
+          "start": 58.86,
+          "end": 59.26,
+          "probability": 0.01294929813593626
+        },
+        {
+          "text": "出",
+          "start": 59.26,
+          "end": 59.78,
+          "probability": 0.21294370293617249
+        },
+        {
+          "text": "大",
+          "start": 59.78,
+          "end": 60.04,
+          "probability": 0.13186734914779663
+        },
+        {
+          "text": "表",
+          "start": 60.04,
+          "end": 60.24,
+          "probability": 0.05843952298164368
+        }
+      ]
+    },
+    {
+      "start": 60.24,
+      "end": 62.32,
+      "text": "愛的明星天",
+      "words": [
+        {
+          "text": "愛",
+          "start": 60.24,
+          "end": 60.72,
+          "probability": 0.28831422328948975
+        },
+        {
+          "text": "的",
+          "start": 60.72,
+          "end": 61.0,
+          "probability": 0.663844108581543
+        },
+        {
+          "text": "明",
+          "start": 61.0,
+          "end": 61.48,
+          "probability": 0.39326193928718567
+        },
+        {
+          "text": "星",
+          "start": 61.48,
+          "end": 61.9,
+          "probability": 0.9648327231407166
+        },
+        {
+          "text": "天",
+          "start": 61.9,
+          "end": 62.32,
+          "probability": 0.30363085865974426
+        }
+      ]
+    },
+    {
+      "start": 62.1,
+      "end": 66.34,
+      "text": "我要送你一獨晚的愛呢",
+      "words": [
+        {
+          "text": "我",
+          "start": 62.1,
+          "end": 63.12,
+          "probability": 0.37737980484962463
+        },
+        {
+          "text": "要",
+          "start": 63.12,
+          "end": 63.48,
+          "probability": 0.20019309222698212
+        },
+        {
+          "text": "送",
+          "start": 63.48,
+          "end": 63.78,
+          "probability": 0.3880905508995056
+        },
+        {
+          "text": "你",
+          "start": 63.78,
+          "end": 64.02,
+          "probability": 0.8831383585929871
+        },
+        {
+          "text": "一",
+          "start": 64.02,
+          "end": 64.32,
+          "probability": 0.14920644462108612
+        },
+        {
+          "text": "獨",
+          "start": 64.32,
+          "end": 64.68,
+          "probability": 0.2258270215243101
+        },
+        {
+          "text": "晚",
+          "start": 64.68,
+          "end": 65.4,
+          "probability": 0.24313850700855255
+        },
+        {
+          "text": "的",
+          "start": 65.4,
+          "end": 65.62,
+          "probability": 0.9250110387802124
+        },
+        {
+          "text": "愛",
+          "start": 65.62,
+          "end": 65.98,
+          "probability": 0.8986437916755676
+        },
+        {
+          "text": "呢",
+          "start": 65.98,
+          "end": 66.34,
+          "probability": 0.49217066168785095
+        }
+      ]
+    },
+    {
+      "start": 65.8,
+      "end": 69.3,
+      "text": "新鮮的星巴是假的",
+      "words": [
+        {
+          "text": "新",
+          "start": 65.8,
+          "end": 66.86,
+          "probability": 0.08775874972343445
+        },
+        {
+          "text": "鮮",
+          "start": 66.86,
+          "end": 67.28,
+          "probability": 0.5528505394856135
+        },
+        {
+          "text": "的",
+          "start": 67.28,
+          "end": 67.46,
+          "probability": 0.6806846261024475
+        },
+        {
+          "text": "星",
+          "start": 67.46,
+          "end": 67.7,
+          "probability": 0.594933807849884
+        },
+        {
+          "text": "巴",
+          "start": 67.7,
+          "end": 68.1,
+          "probability": 0.652916669845581
+        },
+        {
+          "text": "是",
+          "start": 68.1,
+          "end": 68.46,
+          "probability": 0.1289728730916977
+        },
+        {
+          "text": "假",
+          "start": 68.46,
+          "end": 69.02,
+          "probability": 0.26805633306503296
+        },
+        {
+          "text": "的",
+          "start": 69.02,
+          "end": 69.3,
+          "probability": 0.18604236841201782
+        }
+      ]
+    },
+    {
+      "start": 69.5,
+      "end": 71.82,
+      "text": "你就是情的",
+      "words": [
+        {
+          "text": "你",
+          "start": 69.5,
+          "end": 70.58,
+          "probability": 0.37982210516929626
+        },
+        {
+          "text": "就是",
+          "start": 70.58,
+          "end": 71.06,
+          "probability": 0.599741518497467
+        },
+        {
+          "text": "情",
+          "start": 71.06,
+          "end": 71.48,
+          "probability": 0.35965967178344727
+        },
+        {
+          "text": "的",
+          "start": 71.48,
+          "end": 71.82,
+          "probability": 0.8172504305839539
+        }
+      ]
+    },
+    {
+      "start": 71.82,
+      "end": 73.72,
+      "text": "你就是情的",
+      "words": [
+        {
+          "text": "你",
+          "start": 71.82,
+          "end": 72.46,
+          "probability": 0.6927947402000427
+        },
+        {
+          "text": "就是",
+          "start": 72.46,
+          "end": 72.98,
+          "probability": 0.9570916891098022
+        },
+        {
+          "text": "情",
+          "start": 72.98,
+          "end": 73.34,
+          "probability": 0.9970209002494812
+        },
+        {
+          "text": "的",
+          "start": 73.34,
+          "end": 73.72,
+          "probability": 0.9751224517822266
+        }
+      ]
+    },
+    {
+      "start": 73.3,
+      "end": 75.44,
+      "text": "給我的愛維銀",
+      "words": [
+        {
+          "text": "給",
+          "start": 73.3,
+          "end": 73.62,
+          "probability": 0.009299303404986858
+        },
+        {
+          "text": "我",
+          "start": 73.62,
+          "end": 74.3,
+          "probability": 0.7001703381538391
+        },
+        {
+          "text": "的",
+          "start": 74.3,
+          "end": 74.78,
+          "probability": 0.06445854902267456
+        },
+        {
+          "text": "愛",
+          "start": 74.78,
+          "end": 75.04,
+          "probability": 0.5199316740036011
+        },
+        {
+          "text": "維",
+          "start": 75.04,
+          "end": 75.26,
+          "probability": 0.5424258075654507
+        },
+        {
+          "text": "銀",
+          "start": 75.26,
+          "end": 75.44,
+          "probability": 0.24039547890424728
+        }
+      ]
+    },
+    {
+      "start": 77.0,
+      "end": 81.14,
+      "text": "不忘的想念 陪在你身邊",
+      "words": [
+        {
+          "text": "不",
+          "start": 77.0,
+          "end": 78.16,
+          "probability": 0.4825408458709717
+        },
+        {
+          "text": "忘",
+          "start": 78.16,
+          "end": 78.52,
+          "probability": 0.11650799214839935
+        },
+        {
+          "text": "的",
+          "start": 78.52,
+          "end": 78.72,
+          "probability": 0.906876266002655
+        },
+        {
+          "text": "想",
+          "start": 78.72,
+          "end": 78.94,
+          "probability": 0.6918502449989319
+        },
+        {
+          "text": "念",
+          "start": 78.94,
+          "end": 79.44,
+          "probability": 0.9951168298721313
+        },
+        {
+          "text": " 陪",
+          "start": 79.82,
+          "end": 79.94,
+          "probability": 0.55197723954916
+        },
+        {
+          "text": "在",
+          "start": 79.94,
+          "end": 80.38,
+          "probability": 0.9806467294692993
+        },
+        {
+          "text": "你",
+          "start": 80.38,
+          "end": 80.6,
+          "probability": 0.9699852466583252
+        },
+        {
+          "text": "身",
+          "start": 80.6,
+          "end": 80.84,
+          "probability": 0.9973435997962952
+        },
+        {
+          "text": "邊",
+          "start": 80.84,
+          "end": 81.14,
+          "probability": 0.7679099440574646
+        }
+      ]
+    },
+    {
+      "start": 81.2,
+      "end": 83.32,
+      "text": "What the eye will need",
+      "words": [
+        {
+          "text": "What",
+          "start": 81.2,
+          "end": 81.92,
+          "probability": 0.013146582990884781
+        },
+        {
+          "text": " the",
+          "start": 81.92,
+          "end": 82.26,
+          "probability": 0.6310549378395081
+        },
+        {
+          "text": " eye",
+          "start": 82.26,
+          "end": 82.52,
+          "probability": 0.34110116958618164
+        },
+        {
+          "text": " will",
+          "start": 82.52,
+          "end": 82.72,
+          "probability": 0.5107446908950806
+        },
+        {
+          "text": " need",
+          "start": 82.72,
+          "end": 83.32,
+          "probability": 0.30656886100769043
+        }
+      ]
+    }
+  ]
+}
